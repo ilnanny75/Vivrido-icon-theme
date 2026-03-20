@@ -1,0 +1,7 @@
+BLUE_GRADIENT: #00C6FF (Top) -> #0072FF (Bottom) — Per le Cartelle
+
+VIVID_PINK: #F02FC2 -> #6094EA — Per App Multimediali
+
+ORANGE_SUNSET: #FF512F -> #DD2476 — Per App Web/Sistema
+
+GLOW_WHITE: #FFFFFF con opacità 10-20% — Per i riflessi moderni
