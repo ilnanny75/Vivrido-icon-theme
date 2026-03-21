@@ -1,0 +1,41 @@
+#!/bin/bash
+# --- VIVRIDO SUPER MAPPER ---
+# Ispirato alla struttura di Lila HD
+
+BASE="$HOME/.local/share/icons/Vivrido/scalable"
+APPS="$BASE/apps"
+
+echo "🎯 Inizio mappatura massiva icone..."
+
+# --- FUNZIONE PER MAPPATURA VELOCE ---
+map_icons() {
+    local source=$1
+    shift
+    for target in "$@"; do
+        if [ -f "$APPS/$source.svg" ]; then
+            ln -sf "$source.svg" "$APPS/$target.svg"
+        fi
+    done
+}
+
+# --- CATEGORIA: BROWSER ---
+map_icons "web-browser" \
+    firefox google-chrome chromium opera brave-browser \
+    midori epiphany vivaldi-stable microsoft-edge
+
+# --- CATEGORIA: EDITORI DI TESTO ---
+map_icons "accessories-text-editor" \
+    mousepad gedit geany featherpad kwrite \
+    leafpad xed sublime-text code
+
+# --- CATEGORIA: TERMINALI ---
+map_icons "utilities-terminal" \
+    gnome-terminal xfce4-terminal konsole xterm \
+    terminator kitty alacritty terminology
+
+# --- CATEGORIA: SISTEMA ---
+map_icons "preferences-system" \
+    gnome-control-center xfce-settings-manager systemsettings \
+    mx-tools synaptic gdebi
+
+echo "✅ Mappatura completata basata sugli standard Lila HD!"
